@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3efe7;
+  --foreground: #171717;
+  --panel: rgba(255, 250, 244, 0.78);
+  --panel-strong: rgba(255, 249, 242, 0.92);
+  --line: rgba(22, 22, 22, 0.08);
+  --accent: #ef6c33;
+  --accent-strong: #d4521d;
+  --muted: #6a665f;
+  --shadow: 0 24px 80px rgba(44, 26, 5, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(239, 108, 51, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(222, 209, 191, 0.7), transparent 28%),
+    linear-gradient(180deg, #f8f3ec 0%, #efe6da 100%);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(239, 108, 51, 0.18);
+}
+
+.glass-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.mesh-bg {
+  background-image:
+    linear-gradient(rgba(22, 22, 22, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 22, 22, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
